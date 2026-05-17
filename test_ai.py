@@ -1,0 +1,2 @@
+
+print("PYTHON OK DARI XAMPP")
